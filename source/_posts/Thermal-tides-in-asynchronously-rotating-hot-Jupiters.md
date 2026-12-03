@@ -2,7 +2,7 @@
 title: Thermal tides in asynchronously rotating hot Jupiters
 math: true
 date: 2026-11-21 14:08:13
-updated: 2026-11-21 14:08:13
+updated: 2026-12-3 22:16:13
 categories:
     - planetary science
 tags:
@@ -94,6 +94,19 @@ The tidal gravitational potential $U$, tidal force $\vec{F}=\nabla U$
     The regimes of tidal waves:
 
     ![](fig4.png)
+
+    {% note info %}
+    For example, the dispersion relation of the inerital waves is
+    $$
+    |\omega|=\frac{2\Omega k_z}{k}\le 2\Omega
+    $$
+    where $k$ is the wavevector.
+
+    The restoring force decide the 'name' of wave.
+    Coriolis force: inertial wave
+    buoyancy: internal gravity wave
+    compressibility/pressure: acoustic wave
+    {% endnote %}
 
 - A single vertical structure equation
     Eq. (31-32) $\Rightarrow$ Eq. (41) of $y=\delta p/\rho_0$
